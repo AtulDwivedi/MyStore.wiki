@@ -4,5 +4,6 @@ This section provides low level information of the application tables and their'
 |COLUMN NAME | DATA TYPE | NULLABLE | KEY |
 |:-----------|:----------|:---------|:----|
 |CUSTOMER_ID|VARCHAR2 (20)|NO|PK|
+|CUSTOMER_NAME|VARCHAR2 (50)|NO||
 
 ## LOGIN
