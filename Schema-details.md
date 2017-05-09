@@ -40,6 +40,8 @@ This section provides low level information of the application tables and their'
 |STATUS|VARCHAR2(20)|YES||
 
 ## ORDERDETAIL
+|COLUMN NAME | DATA TYPE | NULLABLE | KEY |
+|:-----------|:----------|:---------|:----|
 |ORDERDETAILID|VARCHAR2 (20)|NO|PK|
 |ORDERID|VARCHAR2 (50)|YES|FK|
 |PRODUCTID|VARCHAR2 (20)|YES|FK|
