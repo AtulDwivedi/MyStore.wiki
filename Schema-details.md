@@ -28,3 +28,13 @@ This section provides low level information of the application tables and their'
 |USERNAME|VARCHAR2 (20)|NO|PK|
 |PASSWORD|VARCHAR2 (50)|YES||
 |USERTYPE|VARCHAR2(20)|YES||
+
+## ORDER
+|COLUMN NAME | DATA TYPE | NULLABLE | KEY |
+|:-----------|:----------|:---------|:----|
+|ORDERID|VARCHAR2 (20)|NO|PK|
+|CUSTOMERID|VARCHAR2 (50)|YES|FK|
+|ORDERDATE|DATE|YES||
+|REQUIREDDATE|DATE|YES||
+|DISPATCHDATE|DATE|YES||
+|STATUS|VARCHAR2(20)|YES||
