@@ -21,3 +21,10 @@ This section provides low level information of the application tables and their'
 |SPECIFICATIONS|VARCHAR2(20)|YES||
 |QUANTITYINSTOCK|INTEGER|YES||
 |PRICE|DOUBLE|YES||
+
+## LOGIN
+|COLUMN NAME | DATA TYPE | NULLABLE | KEY |
+|:-----------|:----------|:---------|:----|
+|USERNAME|VARCHAR2 (20)|NO|PK|
+|PASSWORD|VARCHAR2 (50)|YES||
+|USERTYPE|VARCHAR2(20)|YES||
