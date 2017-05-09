@@ -3,11 +3,12 @@ This section provides low level information of the application tables and their'
 ## CUSTOMER   
 |COLUMN NAME | DATA TYPE | NULLABLE | KEY |
 |:-----------|:----------|:---------|:----|
-|CUSTOMER_ID|VARCHAR2 (20)|NO|PK|
-|CUSTOMER_NAME|VARCHAR2 (50)|NO||
+|CUSTOMERID|VARCHAR2 (20)|NO|PK|
+|CUSTOMERNAME|VARCHAR2 (50)|YES||
+|GENDER|VARCHAR2(20)|YES||
+|AGE|VARCHAR2(20)|YES||
+|MOBILENUMBER|BIGINT|YES||
+|EMAIL|VARCHAR2(50)|YES||
+|ADDRESS|VARCHAR2(200)|YES||
 
 ## LOGIN
-|COLUMN NAME | DATA TYPE | NULLABLE | KEY |
-|:-----------|:----------|:---------|:----|
-|CUSTOMER_ID|VARCHAR2 (20)|NO|PK|
-|CUSTOMER_NAME|VARCHAR2 (50)|NO||
